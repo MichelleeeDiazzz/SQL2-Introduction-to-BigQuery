@@ -1,0 +1,94 @@
+---
+title: "Introduction to BigQuery"
+author: "Michelle Diaz"
+date: today
+
+format:
+  html:
+    toc: true
+    toc-title: "Contents"
+    toc-depth: 3
+    number-sections: true
+    smooth-scroll: true
+    embed-resources: true
+    output-file: index.html
+---
+
+**Course:** IBM 6500, Customer Insight Methods and Survey Research **Assignment:** SQL2, Introduction to BigQuery (DataCamp)
+
+# Course-Completion Evidence
+
+![`DataCamp certificate: Introduction to BigQuery`](MDiaz_Intro_BigQuery.png){fig-align="center"}
+
+# Learning Notes and Key Takeaways
+
+The course has four chapters: BigQuery Architecture and Structure, Writing Queries and Data Types, Querying Data in BigQuery, and Data Management Optimization.
+
+## BigQuery Architecture and Structure
+
+**Main ideas.** BigQuery is a popular online analytical processing (OLAP) data warehouse tool for running queries on big data. It works much like SQL, but it handles terabytes and petabytes of data. It both computes and stores data, and the most important concept in this chapter is the separation of computing power from storage.
+
+**Terminology and procedures.**
+
+- **SQL versus BigQuery:** the course compared standard SQL with BigQuery and the differences between them.
+- **Architecture:** the course walked through the components behind BigQuery, including Jupiter, Dremel, Colossus, Capacitor, and Borg. TODO: add one line on what each does, in your words.
+- **Columnar storage:** data is stored in columns, which matters for how tables are created and stored correctly.
+- **Data organization:** data is organized by name into projects, datasets, tables, and regions. A dataset's region is set when the dataset is created and cannot be changed later.
+- **Table structure:** tables follow a hierarchy in BigQuery, and permissions and access rights can be applied at three levels. TODO: name the three levels.
+- **Table rules:** tables have several unique elements that help organize stored data in real-world environments.
+- **Limiting results:** `LIMIT` restricts how many rows a query returns.
+
+**CEP application.** GA4 data can be exported to BigQuery, so large event-level data from a nonprofit website could be queried here when it is too big for a spreadsheet.
+
+## Writing Queries and Data Types
+
+**Main ideas.** This chapter covered finding and ordering table values, combining tables, loading data, and formatting data.
+
+**Important syntax and procedures.**
+
+- **Joins:** using `JOIN` to combine different tables, practiced with an exercise.
+- **Loading data:** methods for loading data using other tools, such as Looker Studio, and for accessing files in Google Cloud Storage, with different file types.
+- **Formatting:** many exercises formatting dates, working with times and dates, and finding data within certain ranges.
+- **Arrays:** creating arrays in a query.
+- **Unstructured data:** how to search unstructured data.
+
+**CEP application.** Date filtering and joins could combine donation records with campaign or website data for a chosen date range.
+
+## Querying Data in BigQuery
+
+**Main ideas.** This chapter focused on optimizing queries, aggregating data, and working with window functions.
+
+**Important syntax and procedures.**
+
+- **CTEs:** common table expressions, used to organize and optimize queries.
+- **Aggregations:** summarizing data across groups.
+- **Window functions:** `RANK`, `LEAD`, and `LAG`, plus row-based window functions.
+- **Filtering with `QUALIFY`:** filters the results of window functions.
+
+## Data Management Optimization
+
+**Main ideas.** This chapter covered more advanced joins and data manipulation.
+
+**Important syntax and procedures.**
+
+- **Join types:** `LEFT JOIN`, `RIGHT JOIN`, and `OUTER JOIN`, and when each is used.
+- **`UNNEST`:** working with nested data.
+- **`CROSS JOIN`:** practiced in an exercise.
+- **Joins with aggregations:** combining joins with summaries.
+- **Data manipulation language (DML):** `UPDATE`, `INSERT`, `DELETE`, `MERGE`, and `CREATE TABLE`.
+
+# Overall Reflection and Future Reference
+
+**Most useful concepts or procedures.** The most useful part was learning how to manage and shape data, not just what it is. Joins, data manipulation statements, and query optimization let you pull the most efficient version of the data you need.
+
+**How BigQuery differs from learning SQL syntax alone.** BigQuery goes beyond SQL syntax because the right tool depends on your data. With very large datasets, BigQuery's separate compute and storage handle the scale, and the best choice depends on the size of your data and what you want to get from it.
+
+**Most challenging concepts or procedures.** The most challenging part was not just learning the code, but using it correctly and remembering it well enough to apply in real situations. Joins and data manipulation statements took the most repetition.
+
+**How BigQuery could support digital marketing analytics, GA4 analysis, or the CEP.** BigQuery lets you work with large datasets and join files from different sources, so a company can cross-reference everything and get one centralized, in-depth view. For GA4, that means combining exported GA4 data with other marketing data in a single place.
+
+**Steps, terms, or query patterns to review again.** I expect to review all of it, in more depth depending on the projects I take on. This course gave me a solid base and an understanding of what BigQuery and SQL make possible, and when the time comes I will recall the tools and apply them correctly.
+
+# Appendix: Publication Links
+
+- [GitHub Repository](https://github.com/YOUR-USERNAME/REPOSITORY-NAME)
